@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "game": "datacenter-sim",
-  "generatedAt": "2026-12-10T20:52:18.719Z",
+  "generatedAt": "2026-12-11T21:57:39.128Z",
   "currency": "USD",
   "providers": {
     "bestbuy": "off",
@@ -18,25 +18,25 @@
       "prev": 629
     },
     "lap_ideapad5": {
-      "price": 770,
+      "price": 1360,
       "base": 749,
       "src": "ebay",
-      "n": 2,
-      "prev": 661
+      "n": 1,
+      "prev": 770
     },
     "lap_mba_m4": {
-      "price": 1080,
+      "price": 1050,
       "base": 999,
       "src": "ebay",
-      "n": 26,
-      "prev": 1050
+      "n": 27,
+      "prev": 1080
     },
     "lap_tuf_a16": {
-      "price": 1370,
+      "price": 1660,
       "base": 1499,
       "src": "ebay",
-      "n": 8,
-      "prev": 1460
+      "n": 16,
+      "prev": 1370
     },
     "lap_legion7i": {
       "price": 4010,
@@ -46,140 +46,140 @@
       "prev": 4010
     },
     "lap_mbp16_max": {
-      "price": 3900,
+      "price": 3730,
       "base": 3999,
       "src": "ebay",
-      "n": 13,
+      "n": 12,
       "prev": 3900
     },
     "mini_ser8": {
       "price": 584,
       "base": 599,
       "src": "ebay",
-      "n": 3,
-      "prev": 588
+      "n": 1,
+      "prev": 584
     },
     "mini_macmini": {
-      "price": 700,
+      "price": 716,
       "base": 599,
       "src": "ebay",
-      "n": 51,
+      "n": 47,
       "prev": 700
     },
     "cpu_r5_7600": {
-      "price": 282,
+      "price": 278,
       "base": 185,
       "src": "ebay",
-      "n": 9,
-      "prev": 278
+      "n": 8,
+      "prev": 282
     },
     "cpu_r5_9600x": {
-      "price": 264,
+      "price": 275,
       "base": 174,
       "src": "ebay",
-      "n": 53,
-      "prev": 258
+      "n": 52,
+      "prev": 264
     },
     "cpu_r7_7700x": {
-      "price": 229,
+      "price": 236,
       "base": 217,
       "src": "ebay",
       "n": 8,
-      "prev": 232
+      "prev": 229
     },
     "cpu_r7_9700x": {
-      "price": 355,
+      "price": 349,
       "base": 339,
       "src": "ebay",
-      "n": 42,
-      "prev": 337
+      "n": 40,
+      "prev": 355
     },
     "cpu_r7_9800x3d": {
-      "price": 478,
+      "price": 451,
       "base": 444,
       "src": "ebay",
-      "n": 61,
-      "prev": 450
+      "n": 64,
+      "prev": 478
     },
     "cpu_r9_9900x": {
-      "price": 489,
+      "price": 507,
       "base": 332,
       "src": "ebay",
       "n": 25,
       "prev": 489
     },
     "cpu_r9_9950x": {
-      "price": 628,
+      "price": 680,
       "base": 549,
       "src": "ebay",
       "n": 24,
-      "prev": 634
+      "prev": 628
     },
     "cpu_tr_9970x": {
-      "price": 3330,
+      "price": 3310,
       "base": 2499,
       "src": "ebay",
       "n": 17,
-      "prev": 3160
+      "prev": 3330
     },
     "cpu_i5_14400": {
-      "price": 251,
+      "price": 255,
       "base": 209,
       "src": "ebay",
-      "n": 28,
-      "prev": 236
+      "n": 29,
+      "prev": 251
     },
     "cpu_i5_14600k": {
-      "price": 304,
+      "price": 307,
       "base": 239,
       "src": "ebay",
-      "n": 44,
+      "n": 45,
       "prev": 304
     },
     "cpu_i7_14700k": {
-      "price": 409,
+      "price": 413,
       "base": 379,
       "src": "ebay",
-      "n": 35,
-      "prev": 413
+      "n": 36,
+      "prev": 409
     },
     "cpu_i9_14900k": {
-      "price": 548,
+      "price": 549,
       "base": 469,
       "src": "ebay",
-      "n": 51,
-      "prev": 550
+      "n": 52,
+      "prev": 548
     },
     "cpu_u5_245k": {
-      "price": 278,
+      "price": 282,
       "base": 179,
       "src": "ebay",
       "n": 28,
-      "prev": 274
+      "prev": 278
     },
     "cpu_u7_265k": {
       "price": 279,
       "base": 299,
       "src": "ebay",
       "n": 25,
-      "prev": 278
+      "prev": 279
     },
     "cpu_u9_285k": {
-      "price": 655,
+      "price": 681,
       "base": 519,
       "src": "ebay",
-      "n": 44,
-      "prev": 653
+      "n": 48,
+      "prev": 655
     },
     "cool_air": {
       "price": 50,
       "base": 39,
       "src": "ebay",
-      "n": 79,
-      "prev": 49
+      "n": 78,
+      "prev": 50
     },
     "cool_aio240": {
-      "price": 97,
+      "price": 98,
       "base": 85,
       "src": "ebay",
       "n": 3,
@@ -189,99 +189,99 @@
       "price": 195,
       "base": 159,
       "src": "ebay",
-      "n": 21,
+      "n": 20,
       "prev": 195
     },
     "mb_a620m": {
-      "price": 143,
+      "price": 144,
       "base": 99,
       "src": "ebay",
-      "n": 59,
-      "prev": 142
+      "n": 60,
+      "prev": 143
     },
     "mb_b650": {
-      "price": 130,
+      "price": 133,
       "base": 169,
       "src": "ebay",
       "n": 38,
       "prev": 130
     },
     "mb_x870e": {
-      "price": 338,
+      "price": 341,
       "base": 349,
       "src": "ebay",
       "n": 85,
-      "prev": 330
+      "prev": 338
     },
     "mb_b760m_ddr4": {
-      "price": 157,
+      "price": 159,
       "base": 119,
       "src": "ebay",
-      "n": 71,
-      "prev": 153
+      "n": 67,
+      "prev": 157
     },
     "mb_z790": {
-      "price": 204,
+      "price": 206,
       "base": 229,
       "src": "ebay",
-      "n": 92,
-      "prev": 200
+      "n": 93,
+      "prev": 204
     },
     "mb_b860": {
-      "price": 183,
+      "price": 180,
       "base": 169,
       "src": "ebay",
-      "n": 29,
-      "prev": 186
+      "n": 27,
+      "prev": 183
     },
     "mb_z890": {
-      "price": 296,
+      "price": 299,
       "base": 299,
       "src": "ebay",
-      "n": 89,
-      "prev": 295
+      "n": 90,
+      "prev": 296
     },
     "mb_trx50": {
       "price": 981,
       "base": 799,
       "src": "ebay",
-      "n": 35,
-      "prev": 1010
+      "n": 34,
+      "prev": 981
     },
     "ram_ddr4_16": {
-      "price": 130,
+      "price": 129,
       "base": 109,
       "src": "ebay",
-      "n": 73,
+      "n": 75,
       "prev": 130
     },
     "ram_ddr4_32": {
-      "price": 237,
+      "price": 230,
       "base": 179,
       "src": "ebay",
       "n": 75,
-      "prev": 230
+      "prev": 237
     },
     "ram_ddr5_16": {
       "price": 288,
       "base": 225,
       "src": "ebay",
-      "n": 22,
-      "prev": 289
+      "n": 24,
+      "prev": 288
     },
     "ram_ddr5_32": {
       "price": 510,
       "base": 420,
       "src": "ebay",
-      "n": 94,
-      "prev": 516
+      "n": 95,
+      "prev": 510
     },
     "ram_ddr5_64": {
-      "price": 996,
+      "price": 981,
       "base": 640,
       "src": "ebay",
-      "n": 6,
-      "prev": 992
+      "n": 8,
+      "prev": 996
     },
     "ram_ddr5_96": {
       "price": 1500,
@@ -291,123 +291,123 @@
       "prev": 1500
     },
     "ssd_1tb": {
-      "price": 179,
+      "price": 210,
       "base": 159,
       "src": "ebay",
-      "n": 5,
-      "prev": 200
+      "n": 3,
+      "prev": 179
     },
     "ssd_2tb": {
-      "price": 371,
+      "price": 370,
       "base": 329,
       "src": "ebay",
       "n": 73,
-      "prev": 380
+      "prev": 371
     },
     "ssd_4tb": {
-      "price": 737,
+      "price": 631,
       "base": 759,
       "src": "ebay",
-      "n": 6,
-      "prev": 793
+      "n": 8,
+      "prev": 737
     },
     "hdd_4tb": {
       "price": 168,
       "base": 119,
       "src": "ebay",
-      "n": 52,
-      "prev": 167
+      "n": 57,
+      "prev": 168
     },
     "hdd_12tb": {
-      "price": 428,
+      "price": 466,
       "base": 299,
       "src": "ebay",
-      "n": 3,
-      "prev": 479
+      "n": 2,
+      "prev": 428
     },
     "hdd_20tb": {
-      "price": 755,
+      "price": 715,
       "base": 469,
       "src": "ebay",
       "n": 2,
-      "prev": 756
+      "prev": 755
     },
     "gpu_5050": {
-      "price": 525,
+      "price": 484,
       "base": 315,
       "src": "ebay",
-      "n": 6,
+      "n": 7,
       "prev": 525
     },
     "gpu_5060": {
-      "price": 585,
+      "price": 595,
       "base": 470,
       "src": "ebay",
-      "n": 64,
-      "prev": 581
+      "n": 63,
+      "prev": 585
     },
     "gpu_5060ti16": {
-      "price": 880,
+      "price": 896,
       "base": 805,
       "src": "ebay",
       "n": 37,
-      "prev": 885
+      "prev": 880
     },
     "gpu_5070": {
-      "price": 1070,
+      "price": 1080,
       "base": 900,
       "src": "ebay",
       "n": 51,
-      "prev": 1080
+      "prev": 1070
     },
     "gpu_5070ti": {
       "price": 1480,
       "base": 1100,
       "src": "ebay",
-      "n": 32,
-      "prev": 1490
+      "n": 38,
+      "prev": 1480
     },
     "gpu_5080": {
-      "price": 1960,
+      "price": 1990,
       "base": 1500,
       "src": "ebay",
-      "n": 99,
-      "prev": 1980
+      "n": 98,
+      "prev": 1960
     },
     "gpu_5090": {
       "price": 7500,
       "base": 4700,
       "src": "ebay",
-      "n": 31,
-      "prev": 7490
+      "n": 30,
+      "prev": 7500
     },
     "gpu_9060xt16": {
-      "price": 728,
+      "price": 725,
       "base": 470,
       "src": "ebay",
-      "n": 13,
-      "prev": 730
+      "n": 12,
+      "prev": 728
     },
     "gpu_9070": {
-      "price": 902,
+      "price": 919,
       "base": 650,
       "src": "ebay",
-      "n": 7,
-      "prev": 909
+      "n": 6,
+      "prev": 902
     },
     "gpu_9070xt": {
-      "price": 1000,
+      "price": 1020,
       "base": 720,
       "src": "ebay",
-      "n": 15,
-      "prev": 1010
+      "n": 14,
+      "prev": 1000
     },
     "gpu_rtxpro6000": {
       "price": 15000,
       "base": 8999,
       "src": "ebay",
       "n": 8,
-      "prev": 15200
+      "prev": 15000
     },
     "gpu_l40s_card": {
       "price": 11800,
@@ -417,73 +417,73 @@
       "prev": 11800
     },
     "gpu_h100_card": {
-      "price": 43300,
+      "price": 44500,
       "base": 28000,
       "src": "ebay",
-      "n": 4,
-      "prev": 44500
+      "n": 3,
+      "prev": 43300
     },
     "psu_550b": {
       "price": 60,
       "base": 65,
       "src": "ebay",
-      "n": 58,
+      "n": 57,
       "prev": 60
     },
     "psu_750g": {
       "price": 80,
       "base": 105,
       "src": "ebay",
-      "n": 80,
+      "n": 83,
       "prev": 80
     },
     "psu_1000g": {
       "price": 135,
       "base": 165,
       "src": "ebay",
-      "n": 87,
-      "prev": 140
+      "n": 86,
+      "prev": 135
     },
     "psu_1300p": {
-      "price": 302,
+      "price": 270,
       "base": 279,
       "src": "ebay",
       "n": 13,
-      "prev": 275
+      "prev": 302
     },
     "psu_1600t": {
       "price": 520,
       "base": 499,
       "src": "ebay",
       "n": 12,
-      "prev": 533
+      "prev": 520
     },
     "case_matx": {
-      "price": 62,
+      "price": 64,
       "base": 69,
       "src": "ebay",
-      "n": 57,
-      "prev": 63
+      "n": 61,
+      "prev": 62
     },
     "case_mid": {
-      "price": 107,
+      "price": 108,
       "base": 99,
       "src": "ebay",
-      "n": 60,
+      "n": 65,
       "prev": 107
     },
     "case_full": {
       "price": 202,
       "base": 189,
       "src": "ebay",
-      "n": 60,
-      "prev": 207
+      "n": 63,
+      "prev": 202
     },
     "net_sw8": {
-      "price": 19.99,
+      "price": 19.98,
       "base": 25,
       "src": "ebay",
-      "n": 67,
+      "n": 66,
       "prev": 19.99
     },
     "net_sw8_25g": {
@@ -494,24 +494,24 @@
       "prev": 90
     },
     "net_usw24": {
-      "price": 338,
+      "price": 328,
       "base": 399,
       "src": "ebay",
-      "n": 13,
+      "n": 14,
       "prev": 338
     },
     "net_crs317": {
-      "price": 510,
+      "price": 505,
       "base": 499,
       "src": "ebay",
       "n": 14,
-      "prev": 509
+      "prev": 510
     },
     "net_sn2410": {
       "price": 2170,
       "base": 6500,
       "src": "ebay",
-      "n": 23,
+      "n": 18,
       "prev": 2170
     },
     "net_7060cx": {
@@ -522,24 +522,24 @@
       "prev": 3270
     },
     "ups_desk": {
-      "price": 286,
+      "price": 249,
       "base": 239,
       "src": "ebay",
-      "n": 15,
-      "prev": 292
+      "n": 12,
+      "prev": 286
     },
     "ups_rack": {
-      "price": 978,
+      "price": 972,
       "base": 2399,
       "src": "ebay",
       "n": 7,
-      "prev": 981
+      "prev": 978
     },
     "cool_boxfan": {
       "price": 30,
       "base": 39,
       "src": "ebay",
-      "n": 72,
+      "n": 71,
       "prev": 30
     },
     "cool_window": {
@@ -553,35 +553,35 @@
       "price": 1090,
       "base": 1199,
       "src": "ebay",
-      "n": 47,
+      "n": 46,
       "prev": 1090
     },
     "srv_r640": {
-      "price": 631,
+      "price": 627,
       "base": 952,
       "src": "ebay",
-      "n": 68,
-      "prev": 632
+      "n": 67,
+      "prev": 631
     },
     "srv_r730": {
-      "price": 393,
+      "price": 404,
       "base": 650,
       "src": "ebay",
-      "n": 40,
-      "prev": 446
+      "n": 34,
+      "prev": 393
     },
     "srv_dl380g10": {
       "price": 1050,
       "base": 2534,
       "src": "ebay",
-      "n": 96,
+      "n": 93,
       "prev": 1050
     },
     "srv_r760_refurb": {
       "price": 17700,
       "base": 5900,
       "src": "ebay",
-      "n": 80,
+      "n": 86,
       "prev": 17700
     },
     "srv_r660": {
@@ -599,18 +599,18 @@
       "prev": 7320
     },
     "srv_r7625": {
-      "price": 25400,
+      "price": 23800,
       "base": 27999,
       "src": "ebay",
-      "n": 57,
-      "prev": 26200
+      "n": 60,
+      "prev": 25400
     },
     "duster_electric": {
       "price": 34,
       "base": 59,
       "src": "ebay",
-      "n": 89,
-      "prev": 35
+      "n": 87,
+      "prev": 34
     },
     "lap_blade16": {
       "price": 4499,
@@ -746,49 +746,49 @@
       "prev": 9
     },
     "nas_ds923": {
-      "price": 2310,
+      "price": 2460,
       "base": 1795,
       "src": "parts",
       "n": 0,
-      "prev": 2520
+      "prev": 2310
     },
     "pre_office": {
-      "price": 940,
+      "price": 982,
       "base": 849,
       "src": "parts",
       "n": 0,
-      "prev": 943
+      "prev": 940
     },
     "pre_homeserver": {
-      "price": 3230,
+      "price": 3360,
       "base": 2399,
       "src": "parts",
       "n": 0,
-      "prev": 3370
+      "prev": 3230
     },
     "pre_gaming": {
-      "price": 3640,
+      "price": 3620,
       "base": 2799,
       "src": "parts",
       "n": 0,
       "prev": 3640
     },
     "pre_aiws": {
-      "price": 21300,
+      "price": 21200,
       "base": 13499,
       "src": "parts",
       "n": 0,
-      "prev": 21400
+      "prev": 21300
     },
     "pre_threadripper": {
-      "price": 25400,
+      "price": 25200,
       "base": 17499,
       "src": "parts",
       "n": 0,
-      "prev": 25500
+      "prev": 25400
     },
     "srv_storage": {
-      "price": 28100,
+      "price": 27200,
       "base": 21999,
       "src": "parts",
       "n": 0,
@@ -802,11 +802,11 @@
       "prev": 59200
     },
     "srv_gpu_h100": {
-      "price": 406400,
+      "price": 416000,
       "base": 284000,
       "src": "parts",
       "n": 0,
-      "prev": 416000
+      "prev": 406400
     },
     "srv_gpu_b200": {
       "price": 515000,
